@@ -1,26 +1,26 @@
 [
   {
-    "position": "Master (President)",
+    "position": "Master",
     "name": "Benjamin Muhlendorf",
     "email": "aepiuvamaster@gmail.com"
   },
   {
-    "position": "Lieutenant Master (Vice President)",
+    "position": "Lieutenant Master",
     "name": "Alexander Levingston",
     "email": "aepiuvaltmaster@gmail.com"
   },
   {
-    "position": "Exchequer (Treasurer)",
+    "position": "Exchequer",
     "name": "Ethan Selvers",
     "email": "aepiuvaexchequer@gmail.com"
   },
   {
-    "position": "Co-Rush Chairs",
+    "position": "Rush Chairs",
     "name": "Andrew Zavalkoff & Drew Ginsberg",
     "email": "aepiuvarushchair@gmail.com"
   },
   {
-    "position": "Co-Social Chairs",
+    "position": "Social Chairs",
     "name": "Fletcher Creech & Michael Racz",
     "email": "aepiuvasocial@gmail.com"
   },
@@ -28,11 +28,6 @@
     "position": "House Manager",
     "name": "Henry Anderson",
     "email": "aepiuvahousemanager@gmail.com"
-  },
-  {
-    "position": "Scribe (Secretary)",
-    "name": "Alexander Katz",
-    "email": "aepiuvascribe@gmail.com"
   },
   {
     "position": "Webmaster",
