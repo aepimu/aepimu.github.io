@@ -1,89 +1,5 @@
 [
   {
-    "name": "Adam Lewis",
-    "hometown": "Chicago, IL",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Daniel Sitrin",
-    "hometown": "Annandale, VA",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Darren Amona",
-    "hometown": "Suffern, NY",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Ethan Schwartz",
-    "hometown": "New York City, NY",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Ezra Thau",
-    "hometown": "Bala Cynwyd, PA",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Gehrig Snyder",
-    "hometown": "Syracuse, NY",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Jake Swersky",
-    "hometown": "Melville, NY",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Jonah Wilentz",
-    "hometown": "Fort Lauderdale, FL",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Justin Lewis",
-    "hometown": "Alexandria, VA",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Landon Jones",
-    "hometown": "Danville, VA",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Micah Israel",
-    "hometown": "Rockville, MD",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Ned Kronenberg",
-    "hometown": "Scarsdale, NY",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Zacary Simonoff",
-    "hometown": "Atlanta, GA",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
-    "name": "Zach Palazzotto",
-    "hometown": "Oakdale, NY",
-    "gradYear": "2026",
-    "position": ""
-  },
-  {
     "name": "Aiden Wycinsky",
     "hometown": "Burke, VA",
     "gradYear": "2027",
@@ -165,7 +81,7 @@
     "name": "Samuel Bromberg",
     "hometown": "West Hartford, CT",
     "gradYear": "2027",
-    "position": "Lieutenant Master, Brotherhood Chair, Philanthropy Chair"
+    "position": "Brotherhood Chair"
   },
   {
     "name": "Sam Kane",
@@ -201,7 +117,7 @@
     "name": "Alec Wachsman",
     "hometown": "Roslyn, NY",
     "gradYear": "2028",
-    "position": "Scribe, Parents Relations Chair"
+    "position": "Parents Relations Chair"
   },
   {
     "name": "Casey Barkan",
@@ -243,19 +159,19 @@
     "name": "Jeremy Negrin",
     "hometown": "New York City, NY",
     "gradYear": "2028",
-    "position": "Co-Social Chair"
+    "position": ""
   },
   {
     "name": "Jonathan Notis",
     "hometown": "Chappaqua, NY",
     "gradYear": "2028",
-    "position": "Exchequer, Professional Development Chair"
+    "position": "Professional Development Chair"
   },
   {
     "name": "Justin Diamond",
     "hometown": "Woodcliff Lake, NJ",
     "gradYear": "2028",
-    "position": "Co-Social Chair, Webmaster, Social Media Chair"
+    "position": "Philanthropy Chair, Webmaster, Social Media Chair"
   },
   {
     "name": "Michael Michelotti",
@@ -279,19 +195,19 @@
     "name": "Zachary Minkin",
     "hometown": "Baltimore, MD",
     "gradYear": "2028",
-    "position": "Master"
+    "position": ""
   },
   {
     "name": "Alexander Katz",
     "hometown": "Atlanta, GA",
     "gradYear": "2029",
-    "position": ""
+    "position": "Scribe"
   },
   {
     "name": "Alexander Levingston",
     "hometown": "Atlanta, GA",
     "gradYear": "2029",
-    "position": ""
+    "position": "Lieutenant Master"
   },
   {
     "name": "Andrew Stearn",
@@ -315,7 +231,7 @@
     "name": "Benjamin Muhlendorf",
     "hometown": "Arlington, VA",
     "gradYear": "2029",
-    "position": ""
+    "position": "Master"
   },
   {
     "name": "Bruce Mathews",
@@ -339,13 +255,13 @@
     "name": "Ethan Selvers",
     "hometown": "Westfield, NJ",
     "gradYear": "2029",
-    "position": ""
+    "position": "Exchequer"
   },
   {
     "name": "Fletcher Creech",
     "hometown": "Virginia Beach, VA",
     "gradYear": "2029",
-    "position": "Community Service Chair"
+    "position": "Co-Social Chair, Community Service Chair"
   },
   {
     "name": "Grant Gutowski",
@@ -387,7 +303,7 @@
     "name": "Michael Racz",
     "hometown": "Roanoke, VA",
     "gradYear": "2029",
-    "position": ""
+    "position": "Co-Social Chair"
   },
   {
     "name": "Oren Pipano",
